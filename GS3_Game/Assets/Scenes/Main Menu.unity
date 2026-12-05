@@ -38859,7 +38859,7 @@ MonoBehaviour:
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
   m_fontSizeMax: 72
-  m_fontStyle: 0
+  m_fontStyle: 1
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
   m_textAlignment: 65535
@@ -60738,7 +60738,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Texture: {fileID: 2800000, guid: 87d796f0795cc8349ab2695dcf5d93fd, type: 3}
+  m_Texture: {fileID: 2800000, guid: cae98cf96115f554daf785f63e351515, type: 3}
   m_UVRect:
     serializedVersion: 2
     x: 0
@@ -62403,7 +62403,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Texture: {fileID: 2800000, guid: 9d71c8b32ba77e8469d59749748c22a0, type: 3}
+  m_Texture: {fileID: 2800000, guid: dc5d7e50e7b8ba948a3f126e5f4709ff, type: 3}
   m_UVRect:
     serializedVersion: 2
     x: 0
@@ -84984,7 +84984,7 @@ MonoBehaviour:
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
   m_fontSizeMax: 72
-  m_fontStyle: 0
+  m_fontStyle: 1
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
   m_textAlignment: 65535
@@ -88092,7 +88092,7 @@ RectTransform:
   m_GameObject: {fileID: 1429072892}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 0.71, y: 0.71, z: 0.71}
+  m_LocalScale: {x: 0.72, y: 0.72, z: 0.72}
   m_ConstrainProportionsScale: 1
   m_Children:
   - {fileID: 966296856}
