@@ -93972,6 +93972,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BotToggleScript
   YesPrompt: {fileID: 2064972197}
+  NoPrompt: {fileID: 1581545657}
   TankIcon: {fileID: 1009871095}
 --- !u!1 &1537587286
 GameObject:

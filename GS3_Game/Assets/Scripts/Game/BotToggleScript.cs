@@ -5,6 +5,7 @@ public class BotToggleScript : MonoBehaviour
     public static bool BotsJoin = true;
     public static bool DisableBotToggle = false;
     public GameObject YesPrompt;
+    public GameObject NoPrompt;
     public GameObject TankIcon;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -13,6 +14,7 @@ public class BotToggleScript : MonoBehaviour
         DisableBotToggle = false;
         BotsJoin = true;
         YesPrompt.SetActive(BotsJoin);
+        NoPrompt.SetActive(!BotsJoin);
         TankIcon.SetActive(BotsJoin);
     }
 
@@ -20,6 +22,7 @@ public class BotToggleScript : MonoBehaviour
     {
         BotsJoin = !BotsJoin;
         YesPrompt.SetActive(BotsJoin);
+        NoPrompt.SetActive(!BotsJoin);
         TankIcon.SetActive(BotsJoin);
     }
 }
