@@ -235,6 +235,17 @@ public class Menu_Tank : MonoBehaviour
             ReadyAction();
         }
     }
+    public void ToggleBot(InputAction.CallbackContext context)
+    {
+        if (!context.performed || HowPlay.TutisActive || BotToggleScript.DisableBotToggle)
+        {
+            return;
+        }
+        else
+        {
+            gameManager.GetComponent<BotToggleScript>().ToggleBots();
+        }
+    }
     public void ReadyAction()
     {
         isReady = !isReady;

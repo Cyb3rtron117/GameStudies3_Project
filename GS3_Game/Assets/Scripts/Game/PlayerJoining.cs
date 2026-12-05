@@ -80,12 +80,21 @@ public class PlayerJoining : MonoBehaviour
         int index = playerInput.playerIndex;
         Destroy(playerInput.gameObject);
     }
+    
 
     public void FillBots()
     {
         GetComponent<HowPlay>().DisableSlideInput();
-        float BotRerollDelay = 0;
         _playerInputManager.DisableJoining();
+        BotToggleScript.DisableBotToggle = true;
+
+        if(!BotToggleScript.BotsJoin)
+        {
+            StartCoroutine(GetComponent<ReadyUp>().Startgame());
+            return;
+        }
+
+        float BotRerollDelay = 0;
         soundScript.PlayReroll();
         for (int i = playerSetups.Count; i < 4; i++)
         {

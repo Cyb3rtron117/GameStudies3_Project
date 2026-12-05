@@ -207,7 +207,7 @@ public class PlayerSpawning : MonoBehaviour
             }
         }
         //Team 2
-        for (int j = 0; j < Team1.Count; j++)
+        for (int j = 0; j < Team2.Count; j++)
         {
             if (Team2[j].GetComponent<Tank_Manager>())
             {

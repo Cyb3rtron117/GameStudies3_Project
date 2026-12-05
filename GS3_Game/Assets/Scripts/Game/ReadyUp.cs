@@ -108,7 +108,7 @@ public class ReadyUp : MonoBehaviour
             }
         }
     }
-    private IEnumerator Startgame()
+    public IEnumerator Startgame()
     {
         yield return new WaitForSeconds(1f);
         _sceneLoading.loadLevel();
